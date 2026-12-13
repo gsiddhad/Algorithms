@@ -12,6 +12,8 @@ This repository combines several former repositories, each kept in its own folde
 | [Computer-Graphics](Computer-Graphics) | Computer graphics (Bresenham, Bezier, clipping, transformations) | Algorithms-Computer-Graphics |
 | [Computer-Networks](Computer-Networks) | Computer networks (CRC, routing, sliding window protocols) | Algorithms-Computer-Networks |
 | [GUI](GUI) | Python Tkinter GUI for algorithms | Algorithms-GUI |
+| [Data-Structures](Data-Structures) | Data structures implementations | Data-Structures |
+| [Cryptography](Cryptography) | Cryptography algorithms | Cryptography |
 
 ## Core algorithms
 
